@@ -1,5 +1,5 @@
 {
-  "Version": "1.0.5",
+  "Version": "1.0.6",
   "Files": [
     {
       "Path": "ClassicUO/Accessibility.dll",
@@ -158,9 +158,9 @@
     {
       "Path": "ClassicUO/Data/Client/seasons.txt",
       "AssetName": "ClassicUO__Data__Client__seasons.txt",
-      "AssetVersion": "1.0.1",
-      "Size": 13482,
-      "Sha256": "49B02F39A839CED96C016BC5DE73E1CBAA0D5E0CA9CDA4B50FC0BBA21FDD610B"
+      "AssetVersion": "1.0.6",
+      "Size": 16901,
+      "Sha256": "040828CB0C97AFAB3E4FFC3447901B000F0B8E060702D31F004251400E838EC8"
     },
     {
       "Path": "ClassicUO/Data/Client/tree.txt",
@@ -2048,16 +2048,16 @@
     {
       "Path": "UltimaOnline/anim4.idx",
       "AssetName": "UltimaOnline__anim4.idx",
-      "AssetVersion": "1.0.5",
+      "AssetVersion": "1.0.6",
       "Size": 1016400,
-      "Sha256": "4A8A63386F7E707580C7D387285DB19905FD74E20F122F89D109CD17D6E528AE"
+      "Sha256": "2912AAF3F8EE10CAF95EB094EB66BCC6843FCF40013AAAEA4F05E3388B621646"
     },
     {
       "Path": "UltimaOnline/anim4.mul",
       "AssetName": "UltimaOnline__anim4.mul",
-      "AssetVersion": "1.0.5",
-      "Size": 829850208,
-      "Sha256": "BA66BBE353B862E1FC8436D41B6AC739EF157D608529729AFFC7E21690361C96"
+      "AssetVersion": "1.0.6",
+      "Size": 829392873,
+      "Sha256": "45C19F45DBB3A32E1687304FF681BF7A9704BB607C62C9F892C92C911B77D578"
     },
     {
       "Path": "UltimaOnline/anim5.idx",
@@ -2174,23 +2174,23 @@
     {
       "Path": "UltimaOnline/art.mul",
       "AssetName": "UltimaOnline__art.mul",
-      "AssetVersion": "1.0.4",
-      "Size": 137949938,
-      "Sha256": "749E57EB44BCC9868A3FAD907F1C7658312BB64AF4313A8451F709892306800C"
+      "AssetVersion": "1.0.6",
+      "Size": 138752086,
+      "Sha256": "1F0F8A35CFDEA5F3207355ED9A18097E57D569CB96D0031E450DF56F9B0DDF8F"
     },
     {
       "Path": "UltimaOnline/artidx.mul",
       "AssetName": "UltimaOnline__artidx.mul",
-      "AssetVersion": "1.0.4",
+      "AssetVersion": "1.0.6",
       "Size": 982608,
-      "Sha256": "B2B77FD5487B280886196741D3A7CAA02C2B3F981FF44AE958A10EE943FDECE4"
+      "Sha256": "168C07744F9858E57DCAA4985BA9FC74A66453E4658A5EA24EB0F1BE7B4A8C8F"
     },
     {
       "Path": "UltimaOnline/artLegacyMUL.uop",
       "AssetName": "UltimaOnline__artLegacyMUL.uop",
-      "AssetVersion": "1.0.4",
-      "Size": 149533272,
-      "Sha256": "A0A5210D462F4D163A27E38CA4DDFA38CD34D74F9379B20D6F57C1A825A15C86"
+      "AssetVersion": "1.0.6",
+      "Size": 150382110,
+      "Sha256": "6747A6BC0840A46DCE00C49FB415604223DB651E3097BBB932950836D6E8390E"
     },
     {
       "Path": "UltimaOnline/Arttable.cfg",
@@ -5100,9 +5100,9 @@
     {
       "Path": "UltimaOnline/staidx1.mul",
       "AssetName": "UltimaOnline__staidx1.mul",
-      "AssetVersion": "1.0.3",
+      "AssetVersion": "1.0.6",
       "Size": 5505024,
-      "Sha256": "0E1B80CBEDAE6D42473794F88F3AE4351B893AC4B7175CD1C3376B3B45842788"
+      "Sha256": "3025A1127079E17A3D5D90E95F95B549758D15D92BFB1CF1D2C615C46B627D1B"
     },
     {
       "Path": "UltimaOnline/staidx1x.mul",
@@ -5184,9 +5184,9 @@
     {
       "Path": "UltimaOnline/statics1.mul",
       "AssetName": "UltimaOnline__statics1.mul",
-      "AssetVersion": "1.0.3",
-      "Size": 22791496,
-      "Sha256": "66D459432BA6CE8ECD2B8C9C72D40E23359878F4C54F28A6B7728ACFA4748C96"
+      "AssetVersion": "1.0.6",
+      "Size": 23077341,
+      "Sha256": "39F4D538D4A6FC2597861CB5706583A1B5541E150D8101D79DDF155D7E45F075"
     },
     {
       "Path": "UltimaOnline/statics1x.mul",
